@@ -1,0 +1,57 @@
+body {
+    background: rgb(64, 197, 142);
+}
+h1 {
+    color: crimson;
+    text-align: center;
+    font-weight: bold;
+}
+header nav {
+    background: rgb(210, 228, 192);
+    overflow: hidden;
+    margin: auto;
+    /*width: 881px;*/
+    width: 1002px;
+    border: 3px solid rgb(224, 17, 17);
+}
+header nav li {
+    list-style: none;
+    float: left;
+}
+header nav li a {
+    padding: 12px;
+    display: block;
+    text-decoration: none;
+    color: mediumblue;
+}        
+header nav li a:hover {
+    background: lightcoral;
+}
+h3 {
+    background: blue;
+    padding: 15px;
+    border: 3px solid rgb(224, 17, 17);
+}
+/*--------------------------*/
+header nav li ul {
+    background: rgb(210, 228, 192);
+    overflow: hidden;
+    margin: auto;
+    width: 160px;
+    border: 3px solid rgb(224, 17, 17);
+
+    display:none;
+    position:absolute;
+    min-width:75px;
+}
+header nav li:hover > ul {
+    display:block;
+}
+header nav li ul li {
+    position:relative;
+}
+header nav li ul li ul {
+    right:-140px;
+    top:0px;
+}	
+/*-------------------------*/

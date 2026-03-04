@@ -1,0 +1,42 @@
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi Aplicación</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+{% block content %}
+<center>
+<h1>Listado de Estudiantes</h1>
+<table class="Table Table-bordered">
+    <thead>
+      <tr>
+        <th>Codigo</th>
+        <th>Nombre</th>
+        <th>Direccion</th>
+        <th>Tel. Residencial</th>
+        <th>Tel. Celular</th>
+        <th>Fecha Nacimiento</th>
+        <th>Curso Participa</th>
+        <th>Mensualidad</th>
+        <th colspan="2">Opciones</th>
+      </tr>
+    </thead> 
+    <tbody> 
+        {% for a in object_list %}
+         <tr>
+          <td>{{ a.codigo }}</td>
+          <td>{{ a.nombre }}</td>
+          <td>{{ a.direcc }}</td>
+          <td>{{ a.telere }}</td>
+          <td>{{ a.telece }}</td>
+          <td>{{ a.fechan }}</td>
+          <td>{{ a.cursos }}</td>
+          <td>{{ a.pagome }}</td>
+          <td><a href="EditaEstu/{{a.id}}" class="btn btn-sm btn-primary">Editar</td></a>
+          <td><a href="EliminaEstu/{{a.id}}" class="btn btn-sm btn-danger">Eliminar</td></a>
+         </tr>
+        {% endfor %}
+    <tbody>
+ </table>
+</center>
+{% endblock %} 

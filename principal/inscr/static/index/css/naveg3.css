@@ -1,0 +1,20 @@
+header nav {
+    background: rgb(210, 228, 192);
+    overflow: hidden;
+    margin: auto;
+    width: 100px;
+    border: 3px solid rgb(224, 17, 17);
+}
+header nav li {
+    list-style: none;
+    float: left;
+}
+header nav li a {
+    padding: 14px;
+    display: block;
+    text-decoration: none;
+    color: mediumblue;
+}        
+header nav li a:hover {
+    background: rgb(128, 193, 240);
+}

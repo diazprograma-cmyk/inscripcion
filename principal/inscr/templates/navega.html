@@ -1,0 +1,54 @@
+{% load static %}
+<head>
+   <link rel="stylesheet" href="{% static 'index/css/navega.css' %}">
+</head>
+<body>
+    <header>
+        <nav>
+            <li><a href="http://127.0.0.1:8000/festudiantes/">Estudiantes</a></li>
+            <li><a href="http://127.0.0.1:8000/fprofesores/">Profesores</a></li>
+            <li><a href="">Ver Listado</a>
+                <ul>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/listestu/')">Alumnos</a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/listprof/')">Profesor</a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/listgrup/')">Gruposs </a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/listcurs/')">Cursoss </a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/listmate/')">Materia </a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/listaula/')">Aulass  </a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/listanda/')">Tandas  </a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/listhora/')">Horario </a></li>
+                </ul>
+            </li>    
+            <li><a href="">Edita y Elimina</a>
+                <ul>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/consestud/')">Alumnos</a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/consprof/')">Profesor</a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/consgrupo/')">Gruposs </a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/conscurso/')">Cursoss </a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/consmater/')">Materia </a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/consaulas/')">Aulass  </a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/constandas/')">Tandas  </a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/conshorar/')">Horario </a></li>
+                </ul>
+            </li>    
+            <li><a href="http://127.0.0.1:8000/finscrip/">Inscripcion</a></li>
+            <li><a href="http://127.0.0.1:8000/fcobros/">Reg. Cobros</a></li>
+            <li><a href="http://127.0.0.1:8000/fcalifica/">Calificaciones</a></li>
+            <li><a href="">Formularios</a>
+                <ul>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/festudiantes/')">Alumnos</a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/fprofesores/')">Profesor</a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/fgrupos/')">Gruposs</a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/fcurso/')">Cursoss </a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/fmateria/')">Materia </a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/faulas/')">Aulass  </a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/ftandas/')">Tandas  </a></li>
+                    <li style="cursor: pointer;"><a onclick="window.open('http://127.0.0.1:8000/fmateria/')">Horario </a></li>
+                </ul>
+            </li>    
+            <li><a href="https://ceducompp.net/about/">Informacion</a></li>
+        </nav>
+    </header>
+    <img src="{% static 'index/img/trebo7.gif' %}" width="1050" height="740"> 
+</body>
+

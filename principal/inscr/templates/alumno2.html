@@ -1,0 +1,66 @@
+{% load static %}
+{% load crispy_forms_tags %}
+<!--{% load static %}-->
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mi Aplicación</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--<link rel="stylesheet" href="{% static 'css/blog.css' %}">  Esto es para poner estilo CSS-->
+</head>
+{% block content %}
+<h1>Listado de Estudiantes</h1>
+<table class="Table Table-bordered">
+    <thead>
+      <tr>
+        <td>Codigo</td>
+        <td>Nombre</td>
+        <td>Direccion</td>
+        <td>Telefono Casa</td>
+        <td>Ttelefono Celular</td>
+        <td>Cedula</td>
+        <td>Fecha Nac.</td>
+        <td>Fecha Ing.</td>
+        <td>Genero</td>
+        <td>Fotografia</td>
+        <td>Areas</td>
+        <td>Sueldo</td>
+      </tr>
+    </thead> 
+    <tbody> 
+       {% if object_list %}
+          {% for p in object_list %}
+            <tr>
+               <td>{{ p.codigo  }}</td>
+               <td>{{ p.nombre  }}</td>
+               <td>{{ p.direcc  }}</td>
+               <td>{{ p.telere  }}</td>
+               <td>{{ p.telece  }}</td>
+               <td>{{ p.cedula  }}</td>
+               <td>{{ p.fechana }}</td>
+               <td>{{ p.fechain }}</td>
+               <td>{{ p.genero  }}</td>
+               <td>{{ p.fotopr  }}</td>
+               <td>{{ p.areaes  }}</td>
+               <td>{{ p.sueldo  }}</td>
+            </tr>
+          {% endfor %}
+       {% else %} 
+          <h1>Fin de los registros</h1>  
+       {% endif %}   
+    <tbody>
+    <style>
+       form {
+          margin-left: 435px;
+          /*margin-left: 0px;*/
+          border: 3px solid black;
+          box-shadow: 10px 10px 20px rgb(9, 9, 9);
+          width: 100%;
+        }
+    </style>
+</table>
+{% endblock %} 
+</html>

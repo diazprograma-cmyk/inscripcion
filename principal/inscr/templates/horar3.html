@@ -1,0 +1,34 @@
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi Aplicación</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+{% block content %}
+<center>
+<h1>Listado de Horario</h1>
+<table class="Table Table-bordered">
+    <thead>
+      <tr>
+        <td>Codigo</td>
+        <td>Nombre</td>
+        <td>Facultad</td>
+        <td>Estatus</td>
+        <th colspan="2">Opciones</th>
+      </tr>
+    </thead> 
+     <tbody> 
+        {% for g in object_list %}
+         <tr>
+            <td>{{ g.codcur }}</td>
+            <td>{{ g.nombre }}</td>
+            <td>{{ g.facult }}</td>
+            <td>{{ g.estatu }}</td>
+            <td><a href="Editacurso/{{g.pk}}" class="btn btn-sm btn-primary">Editar</td></a>
+            <td><a href="Eliminacurso/{{g.pk}}" class="btn btn-sm btn-danger">Eliminar</td></a>
+         </tr>
+        {% endfor %}
+    <tbody>
+ </table>
+</center>
+{% endblock %} 
